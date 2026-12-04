@@ -34,10 +34,23 @@ I use AI-assisted development (LLM, RAG, LangChain, agentic workflows) in my dai
 
 ### 🚀 Featured Project
 
-**Peticim**, a pet adoption app I built end to end with React Native, TypeScript, Firebase and Node.js. Live on both stores with **5,000+ registered users**.
+<table>
+<tr>
+<td width="96" align="center"><a href="https://apps.apple.com/tr/app/peticim/id6841862746"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/f4/a8/91f4a81f-ff43-294d-3f3c-7f2bcbec9ec2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" width="72" alt="Peticim" /></a></td>
+<td>
 
-<a href="https://apps.apple.com/tr/app/peticim/id6841862746"><img alt="App Store" src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" /></a>
-<a href="https://play.google.com/store/apps/details?id=com.zeckydev.peticim"><img alt="Google Play" src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+**Peticim** · Pet adoption and lost pets<br/>
+<sub>5,000+ registered users · React Native · TypeScript · Firebase · Node.js</sub>
+
+</td>
+<td align="center">
+
+<a href="https://apps.apple.com/tr/app/peticim/id6841862746"><img alt="App Store" src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=apple&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.zeckydev.peticim"><img alt="Google Play" src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a>
+
+</td>
+</tr>
+</table>
 
 ### 📫 Contact
 
